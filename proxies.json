@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T08:55:11Z",
-  "expires_at": "2026-12-06T10:55:11Z",
+  "generated_at": "2026-12-06T17:56:24Z",
+  "expires_at": "2026-12-06T19:56:24Z",
   "status": "ok",
   "measurement": {
     "vantage": "github-actions",
@@ -13,49 +13,250 @@
     "direct_baseline": {
       "ok": true,
       "status": 204,
-      "latency_ms": 24.92,
-      "ttfb_ms": 24.89,
+      "latency_ms": 81.24,
+      "ttfb_ms": 81.21,
       "download_mbps": 0.0
     }
   },
   "stats": {
-    "discovered": 4642,
+    "discovered": 5358,
     "tested": 400,
-    "working": 1
+    "working": 10
   },
   "sources": [
     {
       "id": "proxifly",
       "url": "https://raw.githubusercontent.com/proxifly/free-proxy-list/main/proxies/protocols/http/data.txt",
       "ok": true,
-      "accepted": 4559
+      "accepted": 5285
     },
     {
       "id": "speedx",
       "url": "https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt",
       "ok": true,
-      "accepted": 2106
+      "accepted": 2004
     }
   ],
   "proxies": [
     {
-      "host": "34.43.46.91",
-      "port": 80,
+      "host": "45.155.226.177",
+      "port": 3128,
       "protocol": "HTTP",
       "https_connect": true,
       "youtube_probe_ok": true,
-      "latency_ms": 487.55,
-      "ttfb_ms": 487.5,
+      "latency_ms": 536.78,
+      "ttfb_ms": 536.76,
       "latency_samples_ms": [
-        215.94,
-        759.17
+        556.14,
+        517.43
       ],
       "successful_samples": 2,
-      "download_mbps": 0.1394,
+      "download_mbps": 0.7261,
       "download_bytes": 65536,
       "speed_test_ok": true,
-      "checked_at": "2026-12-06T08:53:52Z",
-      "expires_at": "2026-12-06T10:53:52Z",
+      "checked_at": "2026-12-06T17:55:27Z",
+      "expires_at": "2026-12-06T19:55:27Z",
+      "sources": [
+        "proxifly"
+      ]
+    },
+    {
+      "host": "180.34.95.17",
+      "port": 8080,
+      "protocol": "HTTP",
+      "https_connect": true,
+      "youtube_probe_ok": true,
+      "latency_ms": 574.01,
+      "ttfb_ms": 573.98,
+      "latency_samples_ms": [
+        580.29,
+        567.73
+      ],
+      "successful_samples": 2,
+      "download_mbps": 0.5647,
+      "download_bytes": 65536,
+      "speed_test_ok": true,
+      "checked_at": "2026-12-06T17:56:10Z",
+      "expires_at": "2026-12-06T19:56:10Z",
+      "sources": [
+        "proxifly",
+        "speedx"
+      ]
+    },
+    {
+      "host": "102.244.78.61",
+      "port": 8082,
+      "protocol": "HTTP",
+      "https_connect": true,
+      "youtube_probe_ok": true,
+      "latency_ms": 1266.59,
+      "ttfb_ms": 1266.56,
+      "latency_samples_ms": [
+        1273.17,
+        1260.01
+      ],
+      "successful_samples": 2,
+      "download_mbps": null,
+      "download_bytes": 0,
+      "speed_test_ok": false,
+      "checked_at": "2026-12-06T17:55:08Z",
+      "expires_at": "2026-12-06T19:55:08Z",
+      "sources": [
+        "proxifly",
+        "speedx"
+      ]
+    },
+    {
+      "host": "102.244.78.61",
+      "port": 8089,
+      "protocol": "HTTP",
+      "https_connect": true,
+      "youtube_probe_ok": true,
+      "latency_ms": 1293.89,
+      "ttfb_ms": 1293.85,
+      "latency_samples_ms": [
+        1300.75,
+        1287.03
+      ],
+      "successful_samples": 2,
+      "download_mbps": 0.3477,
+      "download_bytes": 65536,
+      "speed_test_ok": true,
+      "checked_at": "2026-12-06T17:55:31Z",
+      "expires_at": "2026-12-06T19:55:31Z",
+      "sources": [
+        "speedx"
+      ]
+    },
+    {
+      "host": "190.9.48.193",
+      "port": 999,
+      "protocol": "HTTP",
+      "https_connect": true,
+      "youtube_probe_ok": true,
+      "latency_ms": 1309.55,
+      "ttfb_ms": 1309.51,
+      "latency_samples_ms": [
+        1719.9,
+        899.19
+      ],
+      "successful_samples": 2,
+      "download_mbps": null,
+      "download_bytes": 0,
+      "speed_test_ok": false,
+      "checked_at": "2026-12-06T17:55:35Z",
+      "expires_at": "2026-12-06T19:55:35Z",
+      "sources": [
+        "proxifly"
+      ]
+    },
+    {
+      "host": "206.135.11.170",
+      "port": 8080,
+      "protocol": "HTTP",
+      "https_connect": true,
+      "youtube_probe_ok": true,
+      "latency_ms": 1449.47,
+      "ttfb_ms": 1449.44,
+      "latency_samples_ms": [
+        2477.14,
+        421.81
+      ],
+      "successful_samples": 2,
+      "download_mbps": 0.2088,
+      "download_bytes": 65536,
+      "speed_test_ok": true,
+      "checked_at": "2026-12-06T17:55:26Z",
+      "expires_at": "2026-12-06T19:55:26Z",
+      "sources": [
+        "proxifly"
+      ]
+    },
+    {
+      "host": "38.158.83.241",
+      "port": 999,
+      "protocol": "HTTP",
+      "https_connect": true,
+      "youtube_probe_ok": true,
+      "latency_ms": 1877.39,
+      "ttfb_ms": 1877.35,
+      "latency_samples_ms": [
+        2149.55,
+        1605.23
+      ],
+      "successful_samples": 2,
+      "download_mbps": null,
+      "download_bytes": 0,
+      "speed_test_ok": false,
+      "checked_at": "2026-12-06T17:55:13Z",
+      "expires_at": "2026-12-06T19:55:13Z",
+      "sources": [
+        "proxifly"
+      ]
+    },
+    {
+      "host": "165.16.58.130",
+      "port": 8080,
+      "protocol": "HTTP",
+      "https_connect": true,
+      "youtube_probe_ok": true,
+      "latency_ms": 2164.11,
+      "ttfb_ms": 2164.07,
+      "latency_samples_ms": [
+        2499.8,
+        1828.42
+      ],
+      "successful_samples": 2,
+      "download_mbps": 0.2636,
+      "download_bytes": 65536,
+      "speed_test_ok": true,
+      "checked_at": "2026-12-06T17:56:22Z",
+      "expires_at": "2026-12-06T19:56:22Z",
+      "sources": [
+        "proxifly"
+      ]
+    },
+    {
+      "host": "38.156.23.41",
+      "port": 999,
+      "protocol": "HTTP",
+      "https_connect": true,
+      "youtube_probe_ok": true,
+      "latency_ms": 3390.91,
+      "ttfb_ms": 3390.86,
+      "latency_samples_ms": [
+        3136.26,
+        3645.55
+      ],
+      "successful_samples": 2,
+      "download_mbps": null,
+      "download_bytes": 0,
+      "speed_test_ok": false,
+      "checked_at": "2026-12-06T17:55:37Z",
+      "expires_at": "2026-12-06T19:55:37Z",
+      "sources": [
+        "proxifly",
+        "speedx"
+      ]
+    },
+    {
+      "host": "173.212.207.102",
+      "port": 1214,
+      "protocol": "HTTP",
+      "https_connect": true,
+      "youtube_probe_ok": true,
+      "latency_ms": 3813.28,
+      "ttfb_ms": 3813.24,
+      "latency_samples_ms": [
+        4694.45,
+        2932.12
+      ],
+      "successful_samples": 2,
+      "download_mbps": null,
+      "download_bytes": 0,
+      "speed_test_ok": false,
+      "checked_at": "2026-12-06T17:54:49Z",
+      "expires_at": "2026-12-06T19:54:49Z",
       "sources": [
         "proxifly",
         "speedx"
